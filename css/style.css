@@ -1,0 +1,285 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 30px 15px;
+  font-family: "Yu Gothic", "Meiryo", sans-serif;
+  text-align: center;
+  color: #76647d;
+  background: linear-gradient(
+    135deg,
+    #fff1f5,
+    #f5efff,
+    #fff8e9
+  );
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 1000px;
+  margin: auto;
+  padding: 30px 20px;
+  background: rgba(255,255,255,0.7);
+  border: 2px solid white;
+  border-radius: 30px;
+  box-shadow: 0 8px 30px rgba(170,140,180,0.15);
+}
+
+.subtitle {
+  color: #bd9abb;
+  letter-spacing: 3px;
+  font-size: 13px;
+}
+
+h1 {
+  color: #bd8eae;
+  font-size: clamp(24px, 5vw, 36px);
+  margin: 15px 0;
+}
+
+.intro {
+  line-height: 2;
+  color: #8d7a91;
+}
+
+.moon {
+  font-size: 45px;
+  color: #d8b5dc;
+  margin: 20px;
+}
+
+#instruction {
+  margin: 25px 0;
+  font-size: 16px;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  margin: 35px 0;
+}
+
+.card-area {
+  width: 190px;
+}
+
+.card-area h2 {
+  color: #ba91b7;
+  font-size: 20px;
+}
+
+.card-caption {
+  font-size: 13px;
+  color: #a18ba5;
+}
+
+.tarot-card {
+  width: 170px;
+  height: 265px;
+  margin: auto;
+  perspective: 1000px;
+}
+
+.card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  transition: transform 1s;
+}
+
+.tarot-card.flipped .card-inner {
+  transform: rotateY(180deg);
+}
+
+.card-back,
+.card-front {
+  position: absolute;
+  inset: 0;
+  border-radius: 18px;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.card-back {
+  background: linear-gradient(145deg, #cbb2dc, #e9c5d9);
+  border: 5px solid white;
+  outline: 2px solid #d5b8d8;
+  color: white;
+  gap: 25px;
+  box-shadow: 0 7px 15px #cbb9d0;
+}
+
+.card-back span {
+  font-size: 40px;
+}
+
+.card-back strong {
+  letter-spacing: 3px;
+  font-size: 15px;
+}
+
+.card-front {
+  transform: rotateY(180deg);
+  background: linear-gradient(160deg, #fffdf8, #fcebf4);
+  border: 5px solid white;
+  outline: 2px solid #e7c6dc;
+  box-shadow: 0 7px 15px #d9c6d9;
+  padding: 12px;
+  color: #8d6d91;
+}
+
+.card-emoji {
+  font-size: 65px;
+  margin-bottom: 15px;
+  animation: float 3s ease-in-out infinite;
+}
+
+.card-name {
+  font-size: 16px;
+  font-weight: bold;
+  margin: 5px 0;
+}
+
+.card-number {
+  font-size: 11px;
+  color: #ba9bbd;
+  margin-bottom: 8px;
+}
+
+button {
+  border: none;
+  border-radius: 40px;
+  padding: 16px 30px;
+  background: linear-gradient(120deg, #e8b9d5, #cbb9e8);
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 5px 12px #ddc9df;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 18px #ceb8d9;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: default;
+  transform: none;
+}
+
+.result {
+  margin: 40px auto 20px;
+  max-width: 750px;
+  padding: 25px;
+  background: #fff8fc;
+  border-radius: 25px;
+  border: 2px dashed #e4c4dd;
+}
+
+.result h2 {
+  color: #bb8cad;
+}
+
+.result-item {
+  padding: 20px;
+  margin: 15px 0;
+  background: white;
+  border-radius: 18px;
+  text-align: left;
+  box-shadow: 0 3px 10px #eee0ed;
+}
+
+.result-item h3 {
+  color: #bd8eae;
+}
+
+.result-item p {
+  line-height: 1.9;
+}
+
+.closing {
+  color: #bc91b4;
+  line-height: 2;
+  margin: 25px 0;
+}
+
+.again-button {
+  background: linear-gradient(120deg, #efc9a9, #e5aeca);
+}
+
+.hidden {
+  display: none;
+}
+
+.sparkles {
+  color: #d6a9ce;
+  font-size: 25px;
+  letter-spacing: 25px;
+  margin: 10px;
+  animation: sparkle 3s infinite;
+}
+
+footer {
+  margin-top: 40px;
+  color: #b99bbd;
+  line-height: 2;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes sparkle {
+  0%, 100% {
+    opacity: 0.4;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+@media (max-width: 600px) {
+  .cards {
+    gap: 20px;
+  }
+
+  .card-area {
+    width: 145px;
+  }
+
+  .tarot-card {
+    width: 135px;
+    height: 215px;
+  }
+
+  .card-emoji {
+    font-size: 48px;
+  }
+
+  .card-name {
+    font-size: 13px;
+  }
+
+  .container {
+    padding: 25px 10px;
+  }
+}

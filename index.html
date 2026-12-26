@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ふわりんタロット占い</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+  <div class="sparkles" aria-hidden="true">✧ ✦ ✧ ✧ ✦</div>
+
+  <main class="container">
+
+    <header>
+      <p class="subtitle">🌙 A little magical moment 🌙</p>
+      <h1>🌷 ふわりんタロット占い 🌷</h1>
+      <p class="intro">
+        そっと心に耳をすませてみましょう。<br>
+        3枚のカードがあなたにメッセージを届けます。
+      </p>
+    </header>
+
+    <section class="fortune-area">
+
+      <div class="moon">☾</div>
+
+      <p id="instruction">
+        心を落ち着けて、カードを引いてみてね。
+      </p>
+
+      <div class="cards">
+
+        <div class="card-area">
+          <h2>🌸 現在</h2>
+          <div class="tarot-card" id="card0">
+            <div class="card-inner">
+              <div class="card-back">
+                <span>✧</span>
+                <strong>FURARIN</strong>
+                <span>🌙</span>
+              </div>
+              <div class="card-front"></div>
+            </div>
+          </div>
+          <p class="card-caption">今のあなた</p>
+        </div>
+
+        <div class="card-area">
+          <h2>🌼 過去</h2>
+          <div class="tarot-card" id="card1">
+            <div class="card-inner">
+              <div class="card-back">
+                <span>✧</span>
+                <strong>FURARIN</strong>
+                <span>🌙</span>
+              </div>
+              <div class="card-front"></div>
+            </div>
+          </div>
+          <p class="card-caption">これまでのあなた</p>
+        </div>
+
+        <div class="card-area">
+          <h2>🌟 未来</h2>
+          <div class="tarot-card" id="card2">
+            <div class="card-inner">
+              <div class="card-back">
+                <span>✧</span>
+                <strong>FURARIN</strong>
+                <span>🌙</span>
+              </div>
+              <div class="card-front"></div>
+            </div>
+          </div>
+          <p class="card-caption">これからのあなた</p>
+        </div>
+
+      </div>
+
+      <button id="drawButton" onclick="drawCards()">
+        ✨ 3枚のカードを引く ✨
+      </button>
+
+      <section id="result" class="result hidden">
+        <h2>💗 あなたへのメッセージ 💗</h2>
+        <div id="resultContents"></div>
+        <p class="closing">
+          今日もあなたに、小さな幸せが訪れますように 🌷
+        </p>
+        <button onclick="resetCards()" class="again-button">
+          🌸 もう一度占う 🌸
+        </button>
+      </section>
+
+    </section>
+
+    <footer>
+      <p>🌙 FURARIN TAROT 🌙</p>
+      <small>占いは自分を見つめるための小さなヒントです。</small>
+    </footer>
+
+  </main>
+
+</body>
+</html>
